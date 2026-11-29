@@ -2,15 +2,11 @@
 
 Suite unificada en C++ con tres retos de bajo nivel: **recursividad**, **búsqueda secuencial en memoria contigua** e **intercambio de valores con punteros**.
 
-**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Grupo G03 · Prof. Mansilla Muñoz York E.
+**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-| Integrante | Rol |
-|---|---|
-| Ian Quiroga | R1–R2: código, compilación y análisis del núcleo |
-| Santino Laudati | R3–R4: cuestionario, informe APA v7 y manual de usuario |
-| Dante Iglesias | R5: Dual-Remote, CHANGELOG, capturas y manual del programador |
+Ian Quiroga – 5.º 3.ª
 
 ## Menú de retos
 
@@ -34,6 +30,6 @@ g++ src/main.cpp -o src/repasogeneral.exe
 
 ## Documentación
 
-- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT06_G03_Informe_v1.0.0.pdf)
+- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT06_QuirogaIan_Informe_v1.0.0.pdf)
 - [Manual del programador](docs/manuales/manual_programador_v1.0.0.pdf) · [Manual del usuario](docs/manuales/manual_usuario_v1.0.0.pdf)
 - [CHANGELOG](docs/CHANGELOG.md)

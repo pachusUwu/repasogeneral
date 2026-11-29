@@ -60,4 +60,4 @@ g++ src/main.cpp -o src/repasogeneral.exe
 
 # 6. Soporte
 
-Ante dudas, contactar al grupo G03: Ian Quiroga, Santino Laudati y Dante Iglesias.
+Ante dudas, contactar a Ian Quiroga (5.º 3.ª).

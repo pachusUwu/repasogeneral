@@ -3,7 +3,7 @@
    Institución: E.E.S.T. N° 1 "Eduardo Ader" - Vicente López
    Archivo: src/main.cpp
    Actividad 6: Suite de Taller de Repaso e Integración
-   Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias
+   Estudiante: Ian Quiroga - 5to 3ra
    ====================================================================
 */
 #include <iostream>
@@ -16,7 +16,7 @@ void intercambiarValores(int* ptrA, int* ptrB);
 int main() {
     cout << "=====================================================" << endl;
     cout << " TALLER INTEGRADOR REPASO - ESTUDIANTES:             " << endl;
-    cout << " Ian Quiroga, Santino Laudati y Dante Iglesias       " << endl;
+    cout << " Ian Quiroga - 5to 3ra                               " << endl;
     cout << "=====================================================" << endl;
 
     // --- RETO 1: RECURSIVIDAD ---

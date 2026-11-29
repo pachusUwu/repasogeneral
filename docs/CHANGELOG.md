@@ -13,7 +13,7 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/
 - Capturas: `ejecucion_repasogeneral.png`, `traza_memoria.png`, `git_remote_dual.png`.
 
 ### Cambiado
-- Encabezado del programa con los nombres del grupo G03 y la institución E.E.S.T. N.° 1.
+- Encabezado del programa con el nombre del estudiante (Ian Quiroga - 5to 3ra) y la institución E.E.S.T. N.° 1.
 
 ## [0.1.0] - 2026-09-24
 

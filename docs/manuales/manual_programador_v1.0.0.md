@@ -27,7 +27,7 @@ Este manual técnico describe la arquitectura de la suite **repasogeneral**, sus
 repasogeneral/
 ├── .gitignore  ├── .gitattributes  ├── LICENSE  ├── README.md
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT06_G03_Informe_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT06_QuirogaIan_Informe_v1.0.0.pdf
 │   ├── CHANGELOG.md
 │   └── manuales/manual_programador_v1.0.0.pdf, manual_usuario_v1.0.0.pdf
 ├── src/main.cpp
