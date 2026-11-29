@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_usuario_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. ¿Qué hace este programa?
 
 **repasogeneral** es un programa de consola que muestra, en una sola ejecución, tres demostraciones de programación en C++:

@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual técnico describe la arquitectura de la suite **repasogeneral**, sus funciones, el modelo de memoria de cada reto, el procedimiento de compilación y la configuración del repositorio Dual-Remote (GitHub + GitLab).

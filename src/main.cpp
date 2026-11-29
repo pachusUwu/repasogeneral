@@ -4,6 +4,7 @@
    Archivo: src/main.cpp
    Actividad 6: Suite de Taller de Repaso e Integración
    Estudiante: Ian Quiroga - 5to 3ra
+   GitHub: pachusUwu (nombre visible: IanQuiroga)
    ====================================================================
 */
 #include <iostream>

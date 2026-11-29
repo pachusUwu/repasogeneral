@@ -8,6 +8,8 @@ Suite unificada en C++ con tres retos de bajo nivel: **recursividad**, **búsque
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Menú de retos
 
 | Reto | Tema | Resultado |
