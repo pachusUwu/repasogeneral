@@ -28,6 +28,8 @@ No requiere que el usuario ingrese datos.
 
 # 3. Cómo ejecutarlo
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `repasogeneral` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 1. Abrir la carpeta `repasogeneral` en Visual Studio Code.
 2. Abrir la terminal con **Ctrl + Ñ**.
 3. Compilar:
